@@ -20,7 +20,7 @@ description: >-
   Details: Soft tan leather, brass studs, strap details with side ties. Some wear on the handles.
 
   Restock not guaranteed.
-available: true
+available: false
 featured: false
 badge: new
 ---
