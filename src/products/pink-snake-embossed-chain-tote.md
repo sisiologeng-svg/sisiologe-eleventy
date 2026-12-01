@@ -12,7 +12,7 @@ description: >-
   Pink snake-embossed tote with chunky silver chain handles and buckle strap details. Bold, glossy and full of 2000s energy.
 
   Restock not guaranteed — once it's gone, it's gone.
-available: true
+available: false
 featured: false
 badge: new
 ---
