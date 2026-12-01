@@ -14,7 +14,7 @@ description: >-
   Black hobo with a front zip pocket, silver hardware and a clip-on shoulder strap. Simple, clean and goes with everything.
 
   Restock not guaranteed — once it's gone, it's gone.
-available: true
+available: false
 featured: false
 badge: new
 ---
