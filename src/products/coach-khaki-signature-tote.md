@@ -14,7 +14,7 @@ description: >-
   Restock not guaranteed, once it’s gone, it’s gone.
 
   Classic Coach signature canvas in soft khaki, elevated with a statement chain-and-patent shoulder strap. Roomy enough for everyday essentials, with that unmistakable Coach horse-and-carriage emblem front and center.
-available: true
+available: false
 featured: false
 badge: sale
 ---
