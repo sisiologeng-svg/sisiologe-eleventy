@@ -16,7 +16,7 @@ description: >-
   Light grey hobo with whipstitch detailing, gold studs and gold ring hardware. Roomy, soft and very easy to wear.
 
   Restock not guaranteed — once it's gone, it's gone.
-available: true
+available: false
 featured: false
 badge: new
 ---
