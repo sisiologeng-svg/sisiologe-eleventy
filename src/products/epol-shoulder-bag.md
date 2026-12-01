@@ -15,7 +15,7 @@ description: >-
   Black nylon shoulder bag with silver stud detailing and multiple zip pockets. Lightweight and practical for daily use. A solid everyday bag for on-the-go days.
 
   Restock not guaranteed — once it's gone, it's gone.
-available: true
+available: false
 featured: false
 badge: sale
 ---
