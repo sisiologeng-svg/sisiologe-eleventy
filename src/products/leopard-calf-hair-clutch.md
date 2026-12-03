@@ -6,13 +6,12 @@ on_sale: false
 category: bags
 image: /images/products/img_6976.jpeg
 image2: /images/products/img_6979.jpeg
-description: |-
+description: |
   Preloved
   Brand: Unbranded
-  Size: Medium
+  Size: 
   Condition: Great
   Leopard print calf hair, envelope flap, gold clasp.
-  Restock not guaranteed.
 available: true
 featured: false
 badge: new
