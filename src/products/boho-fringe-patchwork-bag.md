@@ -1,7 +1,8 @@
 ---
 name: Boho Fringe Patchwork Bag
-price: 15000
-on_sale: false
+price: 9000
+on_sale: true
+original_price: 15000
 category: bags
 image: /images/products/img_3886.jpg
 image2: /images/products/img_3884.jpg

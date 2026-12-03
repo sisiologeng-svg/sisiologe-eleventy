@@ -1,7 +1,8 @@
 ---
 name: Rust Buckle Satchel
-price: 30000
-on_sale: false
+price: 18000
+on_sale: true
+original_price: 30000
 category: bags
 image: /images/products/img_8074.jpeg
 image2: /images/products/img_8075.jpeg

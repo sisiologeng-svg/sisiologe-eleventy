@@ -1,8 +1,9 @@
 ---
 name: Navy Saintjoy Jacquard Bag
 date: 2026-12-03T07:32:00.000+01:00
-price: 30000
-on_sale: false
+price: 18000
+on_sale: true
+original_price: 30000
 category: bags
 image: /images/products/img_6889.jpeg
 image2: /images/products/img_6894.jpeg

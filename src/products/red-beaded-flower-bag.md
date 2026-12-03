@@ -1,8 +1,9 @@
 ---
 name: Red Beaded Flower Bag
 date: 2026-12-03T08:23:00.000+01:00
-price: 35000
-on_sale: false
+price: 21000
+on_sale: true
+original_price: 35000
 category: bags
 image: /images/products/img_4921.jpeg
 image2: /images/products/img_4923.jpeg

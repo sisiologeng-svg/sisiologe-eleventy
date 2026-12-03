@@ -1,7 +1,8 @@
 ---
 name: Marc Jacobs Grey Tote
-price: 50000
-on_sale: false
+price: 30000
+on_sale: true
+original_price: 50000
 category: bags
 image: /images/products/img_1560.jpeg
 image2: /images/products/img_1581.jpeg

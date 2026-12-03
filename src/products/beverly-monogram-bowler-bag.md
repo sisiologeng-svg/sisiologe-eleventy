@@ -1,7 +1,8 @@
 ---
 name: Beverly Monogram Bowler Bag
-price: 25000
-on_sale: false
+price: 15000
+on_sale: true
+original_price: 25000
 category: bags
 image: /images/products/img_4839.jpeg
 description: |-

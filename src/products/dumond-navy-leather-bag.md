@@ -1,7 +1,8 @@
 ---
 name: Dumond Navy Leather Bag
-price: 35000
-on_sale: false
+price: 21000
+on_sale: true
+original_price: 35000
 category: bags
 image: /images/products/img_1537.jpeg
 image2: /images/products/img_1583.jpeg

@@ -1,8 +1,9 @@
 ---
 name: "Coach Brown and Purple Tote "
 date: 2026-10-29T09:18:00.000+01:00
-price: 23000
-on_sale: false
+price: 13800
+on_sale: true
+original_price: 23000
 category: bags
 image: /images/products/img_4283.jpeg
 image2: /images/products/img_4282.jpeg

@@ -1,7 +1,8 @@
 ---
 name: MCM Monogram Satchel
-price: 25000
-on_sale: false
+price: 15000
+on_sale: true
+original_price: 25000
 category: bags
 image: /images/products/img_6439.jpeg
 image2: /images/products/img_6436.jpeg

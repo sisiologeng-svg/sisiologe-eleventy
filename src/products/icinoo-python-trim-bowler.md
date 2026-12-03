@@ -1,7 +1,8 @@
 ---
 name: IciNoo Python-Trim Bowler
-price: 25000
-on_sale: false
+price: 15000
+on_sale: true
+original_price: 25000
 category: bags
 image: /images/products/img_6427.jpeg
 image2: /images/products/img_6431.jpeg

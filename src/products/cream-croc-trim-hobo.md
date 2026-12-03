@@ -1,7 +1,8 @@
 ---
 name: Cream Croc Trim Hobo
-price: 23000
-on_sale: false
+price: 13800
+on_sale: true
+original_price: 23000
 category: bags
 image: /images/products/img_0737.jpeg
 image2: /images/products/img_0741.jpeg

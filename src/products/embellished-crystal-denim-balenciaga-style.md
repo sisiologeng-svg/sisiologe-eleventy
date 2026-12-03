@@ -1,7 +1,8 @@
 ---
 name: Embellished Crystal Denim  (balenciaga style)
-price: 28000
-on_sale: false
+price: 16800
+on_sale: true
+original_price: 28000
 category: bags
 image: /images/products/img_5966.jpeg
 image2: /images/products/img_5968.jpeg

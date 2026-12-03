@@ -1,8 +1,9 @@
 ---
 name: Pink Stingray Flower Tote
 date: 2026-12-02T19:37:00.000+01:00
-price: 30000
-on_sale: false
+price: 18000
+on_sale: true
+original_price: 30000
 category: bags
 image: /images/products/img_5923.jpeg
 image2: /images/products/img_5926.jpeg

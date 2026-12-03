@@ -1,7 +1,8 @@
 ---
 name: Leather Buckle Satchel
-price: 27000
-on_sale: false
+price: 16200
+on_sale: true
+original_price: 27000
 category: bags
 image: /images/products/img_8269.jpeg
 image2: /images/products/img_8272.jpeg

@@ -1,7 +1,8 @@
 ---
 name: Croc-embossed black leat
-price: 30000
-on_sale: false
+price: 18000
+on_sale: true
+original_price: 30000
 category: bags
 image: /images/products/img_6672.jpeg
 image2: /images/products/img_6677.jpeg

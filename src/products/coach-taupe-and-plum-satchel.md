@@ -1,8 +1,9 @@
 ---
 name: Coach Taupe and Plum Satchel
 date: 2026-10-29T09:46:00.000+01:00
-price: 25000
-on_sale: false
+price: 15000
+on_sale: true
+original_price: 25000
 category: bags
 image: /images/products/img_4370.jpeg
 image2: /images/products/img_4368.jpeg

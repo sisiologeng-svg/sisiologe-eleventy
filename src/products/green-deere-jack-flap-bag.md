@@ -1,8 +1,9 @@
 ---
 name: Green Deere Jack Flap Bag
 date: 2026-12-03T09:03:00.000+01:00
-price: 25000
-on_sale: false
+price: 15000
+on_sale: true
+original_price: 25000
 category: bags
 image: /images/products/img_6986.jpeg
 image2: /images/products/img_6989.jpeg

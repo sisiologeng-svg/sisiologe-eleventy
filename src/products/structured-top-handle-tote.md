@@ -1,7 +1,8 @@
 ---
 name: Structured Top-Handle Tote
-price: 20000
-on_sale: false
+price: 12000
+on_sale: true
+original_price: 20000
 category: bags
 image: /images/products/img_5270.jpeg
 image2: /images/products/img_5269.jpeg

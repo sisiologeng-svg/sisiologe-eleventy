@@ -1,7 +1,8 @@
 ---
 name: Coach Plaid Tote
-price: 28000
-on_sale: false
+price: 16800
+on_sale: true
+original_price: 28000
 category: bags
 image: /images/products/img_6337.jpeg
 image2: /images/products/img_6339.jpeg

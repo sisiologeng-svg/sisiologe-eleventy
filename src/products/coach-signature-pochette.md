@@ -1,7 +1,8 @@
 ---
 name: Coach Signature Pochette
-price: 22000
-on_sale: false
+price: 13200
+on_sale: true
+original_price: 22000
 category: bags
 image: /images/products/img_6348.jpeg
 image2: /images/products/img_6351.jpeg

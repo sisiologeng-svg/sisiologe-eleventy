@@ -1,7 +1,8 @@
 ---
 name: Mustard Yellow Leather Satchel
-price: 30000
-on_sale: false
+price: 18000
+on_sale: true
+original_price: 30000
 category: bags
 image: /images/products/img_8079.jpeg
 image2: /images/products/img_8082.jpeg

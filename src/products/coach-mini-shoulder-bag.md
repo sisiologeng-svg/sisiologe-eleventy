@@ -1,8 +1,9 @@
 ---
 name: Coach Mini Shoulder Bag
 date: 2026-10-29T09:08:00.000+01:00
-price: 20000
-on_sale: false
+price: 12000
+on_sale: true
+original_price: 20000
 category: bags
 image: /images/products/img_4269.jpeg
 image2: /images/products/img_4268.jpeg

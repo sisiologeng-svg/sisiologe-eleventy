@@ -1,7 +1,8 @@
 ---
 name: MNG Pocket Noir
-price: 25000
-on_sale: false
+price: 15000
+on_sale: true
+original_price: 25000
 category: bags
 image: /images/products/img_7144.jpeg
 image2: /images/products/img_7148.jpeg

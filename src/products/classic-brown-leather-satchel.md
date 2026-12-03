@@ -1,7 +1,8 @@
 ---
 name: Classic Brown Leather Satchel
-price: 20000
-on_sale: false
+price: 12000
+on_sale: true
+original_price: 20000
 category: bags
 image: /images/products/img_7899.jpeg
 image2: /images/products/img_7902.jpeg

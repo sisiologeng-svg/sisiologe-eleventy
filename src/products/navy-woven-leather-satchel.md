@@ -1,7 +1,8 @@
 ---
 name: Navy Woven Leather Satchel
-price: 30000
-on_sale: false
+price: 18000
+on_sale: true
+original_price: 30000
 category: bags
 image: /images/products/img_8108.jpeg
 image2: /images/products/img_8114.jpeg

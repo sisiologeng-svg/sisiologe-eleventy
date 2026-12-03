@@ -1,8 +1,9 @@
 ---
 name: Teal Leather Tassel Bag
 date: 2026-12-03T08:58:00.000+01:00
-price: 28000
-on_sale: false
+price: 16800
+on_sale: true
+original_price: 28000
 category: bags
 image: /images/products/img_6430.jpeg
 image2: /images/products/img_6432-2.jpeg

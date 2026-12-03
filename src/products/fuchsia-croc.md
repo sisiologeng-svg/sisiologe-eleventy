@@ -1,7 +1,8 @@
 ---
 name: Fuchsia Croc
-price: 24000
-on_sale: false
+price: 14400
+on_sale: true
+original_price: 24000
 category: bags
 image: /images/products/img_7088.jpeg
 image2: /images/products/img_7090.jpeg

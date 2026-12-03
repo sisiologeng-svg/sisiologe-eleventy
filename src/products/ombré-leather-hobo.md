@@ -1,7 +1,8 @@
 ---
 name: Ombré Leather Hobo
-price: 28000
-on_sale: false
+price: 16800
+on_sale: true
+original_price: 28000
 category: bags
 image: /images/products/img_6455.jpeg
 image2: /images/products/img_6461.jpeg

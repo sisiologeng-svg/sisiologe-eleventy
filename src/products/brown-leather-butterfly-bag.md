@@ -1,8 +1,9 @@
 ---
 name: Brown Leather Butterfly Bag
 date: 2026-12-03T08:34:00.000+01:00
-price: 35000
-on_sale: false
+price: 21000
+on_sale: true
+original_price: 35000
 category: bags
 image: /images/products/img_5233.jpeg
 image2: /images/products/img_5220.jpeg

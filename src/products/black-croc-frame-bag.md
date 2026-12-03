@@ -1,8 +1,9 @@
 ---
 name: Black Croc Frame Bag
 date: 2026-12-03T07:41:00.000+01:00
-price: 25000
-on_sale: false
+price: 15000
+on_sale: true
+original_price: 25000
 category: bags
 image: /images/products/img_6911.jpeg
 image2: /images/products/img_6915.jpeg

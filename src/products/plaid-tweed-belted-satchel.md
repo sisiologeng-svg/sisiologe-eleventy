@@ -1,7 +1,8 @@
 ---
 name: Plaid Tweed Belted Satchel
-price: 35000
-on_sale: false
+price: 21000
+on_sale: true
+original_price: 35000
 category: bags
 image: /images/products/img_8312.jpeg
 image2: /images/products/img_8314.jpeg

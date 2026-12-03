@@ -1,8 +1,9 @@
 ---
 name: Beaded Geometric Bag
 date: 2026-10-23T16:05:00.000+01:00
-price: 27000
-on_sale: false
+price: 16200
+on_sale: true
+original_price: 27000
 category: bags
 image: /images/products/img_3535.jpeg
 image2: /images/products/img_3539.jpeg
