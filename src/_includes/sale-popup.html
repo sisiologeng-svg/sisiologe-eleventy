@@ -1,0 +1,44 @@
+{% if salepopup.active %}
+<div id="sale-popup" class="sale-popup" role="dialog" aria-modal="true" aria-labelledby="sale-popup-title" hidden>
+  <div class="sale-popup__card">
+    <button type="button" class="sale-popup__close" aria-label="Close">&times;</button>
+    <div class="sale-popup__kicker">{{ salepopup.kicker }}</div>
+    <h2 id="sale-popup-title">{{ salepopup.title }}</h2>
+    <p>{{ salepopup.message }}</p>
+    <a class="sale-popup__btn" href="{{ salepopup.link }}">{{ salepopup.button }}</a>
+    {% if salepopup.image %}<img class="sale-popup__img" src="{{ salepopup.image }}" alt="Sale" loading="lazy">{% endif %}
+  </div>
+</div>
+<style>
+.sale-popup{position:fixed;top:0;right:0;bottom:0;left:0;z-index:99999;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.6)}
+.sale-popup[hidden]{display:none}
+.sale-popup__card{position:relative;width:100%;max-width:380px;max-height:94vh;overflow:hidden;background:#FDD90A;color:#1b1306;border-radius:20px;padding:26px 20px 0;text-align:center;box-shadow:0 14px 50px rgba(0,0,0,.35);animation:salePop .35s ease}
+.sale-popup__close{position:absolute;top:6px;right:12px;z-index:2;background:none;border:0;font-size:30px;line-height:1;cursor:pointer;color:#1b1306}
+.sale-popup__kicker{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+.sale-popup h2{margin:8px 0 6px;font-size:clamp(26px,8vw,34px);font-weight:900;line-height:1.05;letter-spacing:-.5px;text-transform:uppercase}
+.sale-popup p{margin:0 0 16px;font-size:16px;font-weight:600;line-height:1.35}
+.sale-popup__btn{display:inline-block;background:#1b1306;color:#fff;padding:13px 30px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.sale-popup__img{display:block;margin:12px auto 0;width:auto;height:auto;max-width:82%;max-height:40vh}
+@keyframes salePop{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+</style>
+<script>
+(function () {
+  try {
+    var p = window.location.pathname;
+    if (p.indexOf('/checkout') === 0 || p.indexOf('/admin') === 0) return;
+    if (sessionStorage.getItem('sisiSalePopupSeen')) return;
+  } catch (e) {}
+  var box = document.getElementById('sale-popup');
+  if (!box) return;
+  function close() { box.hidden = true; }
+  setTimeout(function () {
+    box.hidden = false;
+    try { sessionStorage.setItem('sisiSalePopupSeen', '1'); } catch (e) {}
+  }, 800);
+  box.addEventListener('click', function (e) { if (e.target === box) close(); });
+  box.querySelector('.sale-popup__close').addEventListener('click', close);
+  box.querySelector('.sale-popup__btn').addEventListener('click', close);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+})();
+</script>
+{% endif %}
