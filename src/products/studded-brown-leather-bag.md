@@ -17,7 +17,7 @@ description: >-
   Rich brown leather bag with silver stud trim on the front pockets and buckle closures. Well-worn leather with a lived-in, vintage feel. Great for anyone who loves a rugged, textured look.
 
   Restock not guaranteed — once it's gone, it's gone.
-available: true
+available: false
 featured: false
 badge: new
 ---
