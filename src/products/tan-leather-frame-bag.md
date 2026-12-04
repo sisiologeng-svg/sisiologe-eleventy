@@ -17,7 +17,7 @@ description: |-
   Condition: Great 💯
   Tan leather, gold clasp frame, gold loop detail, single top handle.
   Restock not guaranteed.
-available: true
+available: false
 featured: false
 badge: new
 ---
