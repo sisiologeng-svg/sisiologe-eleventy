@@ -14,7 +14,7 @@ description: |-
   Condition: Good
   Croc embossed leather, rolled handles, double zip, gold hardware.
   Restock not guaranteed.
-available: true
+available: false
 featured: false
 badge: new
 ---
