@@ -16,7 +16,7 @@ description: |-
   Condition: Great
   Slouchy black leather, silver buckle straps, two side pockets.
   Restock not guaranteed.
-available: true
+available: false
 featured: false
 badge: new
 ---
