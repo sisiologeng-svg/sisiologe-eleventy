@@ -1,7 +1,7 @@
 ---
 name: Mustard Coach Signature Bag
 date: 2026-12-03T06:48:00.000+01:00
-price: 21000
+price: 25000
 on_sale: true
 original_price: 35000
 category: bags
@@ -16,7 +16,7 @@ description: |-
   Condition: Great 
   Beige signature fabric, mustard patent trim, brass hardware, Coach hangtag.
   Restock not guaranteed.
-available: false
+available: true
 featured: false
 badge: new
 ---
