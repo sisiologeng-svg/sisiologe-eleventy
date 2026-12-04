@@ -14,7 +14,7 @@ description: >-2
   Wine-red leather shoulder bag with clean lines and contrast stitching. Simple, understated, and easy to style. A no-fuss everyday piece for the minimalist in you.
 
   Restock not guaranteed — once it's gone, it's gone.
-available: true
+available: false
 featured: false
 badge: sale
 ---
