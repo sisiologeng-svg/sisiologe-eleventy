@@ -19,7 +19,7 @@ description: >-
   Restock not guaranteed, once it’s gone, it’s gone.
 
   Allover monogram canvas Boston bag finished with vivid pink leather trim and detachable crossbody strap. Fun color pop on a classic silhouette.
-available: true
+available: false
 featured: false
 badge: sale
 ---
