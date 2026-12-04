@@ -15,7 +15,7 @@ description: >-
   Khaki monogram camo bag with cargo flap pockets, gold snap hardware and a red patent logo tag. Utility style with a designer twist.
 
   Restock not guaranteed — once it's gone, it's gone.
-available: true
+available: false
 featured: false
 badge: new
 ---
