@@ -21,7 +21,7 @@ description: >-
   Details: Brown signature canvas, purple stripe and leather handles, kiss lock centre pocket.
 
   Restock not guaranteed.
-available: true
+available: false
 featured: false
 badge: new
 ---
