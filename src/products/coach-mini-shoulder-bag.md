@@ -21,7 +21,7 @@ description: >-
   Details: Khaki logo fabric, cream centre stripe, gold chain links, comes with a crossbody strap.
 
   Restock not guaranteed. 
-available: true
+available: false
 featured: false
 badge: new
 ---
