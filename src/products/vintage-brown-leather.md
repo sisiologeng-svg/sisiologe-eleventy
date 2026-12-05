@@ -15,7 +15,7 @@ description: >-
   Soft brown leather slouch bag with a relaxed, pillowy silhouette, front zip pocket, and antique brass ring hardware. Understated and easy — the kind of bag that goes with absolutely everything.
 
   Restock not guaranteed — once it’s gone, it’s gone.
-available: true
+available: false
 featured: false
 badge: sale
 ---
