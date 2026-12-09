@@ -20,7 +20,7 @@ description: >-
   Distressed lambskin, gunmetal studs, tassel zip pulls, crossbody strap included.
 
   Restock not guaranteed.
-available: true
+available: false
 featured: false
 badge: new
 ---
