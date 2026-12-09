@@ -16,7 +16,7 @@ description: |-
   Condition: Great
   Details: Smooth and croc-embossed leather panels, zip top, shoulder handles.
   Restock not guaranteed.
-available: true
+available: false
 featured: false
 badge: new
 ---
