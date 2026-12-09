@@ -16,7 +16,7 @@ description: |-
   Condition: Great
   Red and black beads in a flower pattern, black bead handle, zip top.
   Restock not guaranteed.
-available: true
+available: false
 featured: false
 badge: new
 ---
