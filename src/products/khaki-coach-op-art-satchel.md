@@ -20,7 +20,7 @@ description: >-
   Op art signature fabric, brown leather trim, silver hardware, crossbody strap included.
 
   Restock not guaranteed.
-available: true
+available: false
 featured: false
 badge: new
 ---
