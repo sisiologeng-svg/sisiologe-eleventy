@@ -16,7 +16,7 @@ description: |-
   Condition: Great
   Black pebbled leather, bow detail, silver hardware, crossbody strap included.
   Restock not guaranteed.
-available: true
+available: false
 featured: false
 badge: new
 ---
