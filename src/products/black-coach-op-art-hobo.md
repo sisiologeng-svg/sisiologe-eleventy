@@ -15,7 +15,7 @@ description: |-
   Condition: Good
   Black op art signature fabric, leather strap with silver clip hardware.
   SWIPE TO SEE DEFECT ON ZIPPER 
-available: true
+available: false
 featured: false
 badge: new
 ---
