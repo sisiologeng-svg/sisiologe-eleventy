@@ -1,9 +1,8 @@
 ---
 name: Guess Camo Denim Mini Backpack
 date: 2026-10-23T16:14:00.000+01:00
-price: 12000
-on_sale: true
-original_price: 20000
+price: 20000
+on_sale: false
 category: bags
 image: /images/products/img_3636.jpeg
 image2: /images/products/img_3641.jpeg

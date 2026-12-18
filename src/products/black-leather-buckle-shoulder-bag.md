@@ -1,9 +1,8 @@
 ---
 name: Black Leather Buckle Shoulder Bag
 date: 2026-12-03T07:10:00.000+01:00
-price: 18000
-on_sale: true
-original_price: 30000
+price: 30000
+on_sale: false
 category: bags
 image: /images/products/img_5972.jpeg
 image2: /images/products/img_5973.jpeg

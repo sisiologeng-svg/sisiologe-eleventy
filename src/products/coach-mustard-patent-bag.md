@@ -1,9 +1,8 @@
 ---
 name: Coach Mustard Patent Bag
 date: 2026-10-29T08:54:00.000+01:00
-price: 16800
-on_sale: true
-original_price: 28000
+price: 28000
+on_sale: false
 category: bags
 image: /images/products/img_4252.jpeg
 image2: /images/products/img_4253.jpeg

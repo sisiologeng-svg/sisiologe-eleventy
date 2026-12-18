@@ -1,8 +1,7 @@
 ---
 name: "Croc-Embossed City Bag "
-price: 16200
-on_sale: true
-original_price: 27000
+price: 27000
+on_sale: false
 category: bags
 image: /images/products/img_8631.jpeg
 image2: /images/products/img_8635.jpeg

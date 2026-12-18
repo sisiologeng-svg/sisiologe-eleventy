@@ -1,8 +1,7 @@
 ---
 name: Coach Tassel Tote
-price: 21000
-on_sale: true
-original_price: 34996
+price: 34996
+on_sale: false
 category: bags
 image: /images/products/img_1340.jpeg
 image2: /images/products/img_1350.jpeg

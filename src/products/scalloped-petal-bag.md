@@ -1,8 +1,7 @@
 ---
 name: Scalloped Petal Bag
-price: 9000
-on_sale: true
-original_price: 15000
+price: 15000
+on_sale: false
 category: bags
 image: /images/products/img_5739.jpeg
 image2: /images/products/img_5740.jpeg

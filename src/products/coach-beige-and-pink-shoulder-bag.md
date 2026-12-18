@@ -1,9 +1,8 @@
 ---
 name: Coach Beige and Pink Shoulder Bag
 date: 2026-10-29T10:02:00.000+01:00
-price: 16200
-on_sale: true
-original_price: 27000
+price: 27000
+on_sale: false
 category: bags
 image: /images/products/img_4418.jpeg
 image2: /images/products/img_4422.jpeg

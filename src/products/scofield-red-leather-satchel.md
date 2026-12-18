@@ -1,8 +1,7 @@
 ---
 name: Scofield Red Leather Satchel
-price: 21000
-on_sale: true
-original_price: 35000
+price: 35000
+on_sale: false
 category: bags
 image: /images/products/img_1633.jpeg
 image2: /images/products/img_1634.jpeg

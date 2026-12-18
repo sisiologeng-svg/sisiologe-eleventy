@@ -1,9 +1,8 @@
 ---
 name: Balenciaga Mini City in Taupe
 date: 2026-12-03T07:35:00.000+01:00
-price: 24000
-on_sale: true
-original_price: 40000
+price: 40000
+on_sale: false
 category: bags
 image: /images/products/img_6901.jpeg
 image2: /images/products/img_6904.jpeg

@@ -1,9 +1,8 @@
 ---
 name: Burgundy Rebecca Minkoff Satchel
 date: 2026-12-03T08:53:00.000+01:00
-price: 24000
-on_sale: true
-original_price: 40000
+price: 40000
+on_sale: false
 category: bags
 image: /images/products/img_5786.jpeg
 image2: /images/products/img_5792.jpeg

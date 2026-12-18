@@ -1,9 +1,8 @@
 ---
 name: Grey Leather Panel Bag
 date: 2026-10-29T09:24:00.000+01:00
-price: 15000
-on_sale: true
-original_price: 25000
+price: 25000
+on_sale: false
 category: bags
 image: /images/products/img_4293.jpeg
 image2: /images/products/img_4294.jpeg

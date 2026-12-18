@@ -1,8 +1,7 @@
 ---
 name: Monogram Green Trim Bowler
-price: 14400
-on_sale: true
-original_price: 24000
+price: 24000
+on_sale: false
 category: bags
 image: /images/products/img_7478.jpeg
 image2: /images/products/img_7480.jpeg

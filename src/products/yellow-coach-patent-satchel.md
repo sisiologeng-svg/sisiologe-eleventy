@@ -1,9 +1,8 @@
 ---
 name: Yellow Coach Patent Satchel
 date: 2026-12-02T19:30:00.000+01:00
-price: 18000
-on_sale: true
-original_price: 30000
+price: 30000
+on_sale: false
 category: bags
 image: /images/products/img_5450.jpeg
 image2: /images/products/img_5445.jpeg

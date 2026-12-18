@@ -1,8 +1,7 @@
 ---
 name: D&G Coccodrill
-price: 13800
-on_sale: true
-original_price: 23000
+price: 23000
+on_sale: false
 category: bags
 image: /images/products/img_7293.jpeg
 image2: /images/products/img_7290.jpeg
