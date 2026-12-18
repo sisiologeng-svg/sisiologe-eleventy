@@ -15,7 +15,7 @@ description: |-
   Condition: Good
   Black and grey signature fabric, patent trim, turnlock front pocket.
   Restock not guaranteed.
-available: true
+available: false
 featured: false
 badge: new
 ---
