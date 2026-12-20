@@ -170,21 +170,21 @@ const lagosDelivery = {
 };
 
 const outsideLagosDelivery = {
-  "Abeokuta": 6500, "Ijebu Ode": 6500, "Shagamu": 6500, "Ibadan": 6500,
-  "Ilorin": 8000, "Ekiti": 8000, "Ondo": 8000, "Osun": 8000,
-  "Pan Atlantic University": 8500,
-  "Aba": 9500, "Abuja": 9500, "Asaba": 9500, "Awka": 9500,
-  "Benin": 9500, "Enugu": 9500, "Calabar": 9500, "Kaduna": 9500,
-  "Kano": 9500, "Nnewi": 9500, "Onitsha": 9500, "Owerri": 9500,
-  "Port Harcourt": 9500, "Sapele": 9500, "Umuahia": 9500,
-  "Uyo": 9500, "Warri": 9500,
-  "Abakaliki": 10000, "Bauchi": 10000, "Birnin Kebbi": 10000,
-  "Bonny": 10000, "Damaturu": 10000, "Dutse": 10000, "Eket": 10000,
-  "Gombe": 10000, "Gusau": 10000, "Jalingo": 10000, "Jos": 10000,
-  "Katsina": 10000, "Lafia": 10000, "Lokoja": 10000, "Makurdi": 10000,
-  "Maiduguri": 10000, "Minna": 10000, "Nsukka": 10000, "Sokoto": 10000,
-  "Suleja": 10000, "Yenegoa": 10000, "Yola": 10000, "Zaria": 10000,
-  "Ikot Ekpene": 10000
+  "Abeokuta": 6000, "Ijebu Ode": 6000, "Shagamu": 6000, "Ibadan": 6000,
+  "Ilorin": 7500, "Ekiti": 7500, "Ondo": 7500, "Osun": 7500,
+  "Pan Atlantic University": 8000,
+  "Aba": 9000, "Abuja": 9000, "Asaba": 9000, "Awka": 9000,
+  "Benin": 9000, "Enugu": 9000, "Calabar": 9000, "Kaduna": 9000,
+  "Kano": 9000, "Nnewi": 9000, "Onitsha": 9000, "Owerri": 9000,
+  "Port Harcourt": 9000, "Sapele": 9000, "Umuahia": 9000,
+  "Uyo": 9000, "Warri": 9000,
+  "Abakaliki": 9500, "Bauchi": 9500, "Birnin Kebbi": 9500,
+  "Bonny": 9500, "Damaturu": 9500, "Dutse": 9500, "Eket": 9500,
+  "Gombe": 9500, "Gusau": 9500, "Jalingo": 9500, "Jos": 9500,
+  "Katsina": 9500, "Lafia": 9500, "Lokoja": 9500, "Makurdi": 9500,
+  "Maiduguri": 9500, "Minna": 9500, "Nsukka": 9500, "Sokoto": 9500,
+  "Suleja": 9500, "Yenegoa": 9500, "Yola": 9500, "Zaria": 9500,
+  "Ikot Ekpene": 9500
 };
 
 // ===== DELIVERY SCHEDULE =====
@@ -290,7 +290,9 @@ function payWithPaystack() {
   const phone = document.getElementById('customerPhone')?.value?.trim();
   const delivery = document.querySelector('input[name="delivery"]:checked')?.value;
   if (!name || !email || !phone) { showToast('Please fill in all your details!'); return; }
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showToast('Please enter a valid email address!'); return; }
   if (!delivery) { showToast('Please select a delivery method!'); return; }
+  if (delivery !== 'stockpile' && deliveryFee === 0) { showToast('Please select your delivery area!'); return; }
   if (cart.length === 0) { showToast('Your cart is empty!'); return; }
   const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
   let discount = 0;
