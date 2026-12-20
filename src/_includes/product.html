@@ -106,3 +106,18 @@ function switchImage(src, el) {
   el.style.borderColor = 'var(--olive)';
 }
 </script>
+
+<!-- Snap Pixel START: View Content, do not delete -->
+<script>
+try {
+  if (window.snaptr) {
+    snaptr('track', 'VIEW_CONTENT', {
+      'price': Number('{{ price }}') || 0,
+      'currency': 'NGN',
+      'item_ids': ['{{ page.fileSlug }}'],
+      'item_category': '{{ category }}'
+    });
+  }
+} catch (e) {}
+</script>
+<!-- Snap Pixel END -->

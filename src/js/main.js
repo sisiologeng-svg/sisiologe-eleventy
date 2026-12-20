@@ -1,5 +1,14 @@
 // ===== SISÍOLÓGE SCRIPTS =====
 
+// ===== SNAP PIXEL HELPER: do not delete =====
+// Sends an event to Snapchat. If the pixel fails to load, it does nothing,
+// so the rest of the site (cart, Paystack) keeps working.
+function snapTrack(eventName, data) {
+  try {
+    if (window.snaptr) snaptr('track', eventName, data);
+  } catch (e) {}
+}
+
 // ===== THEME TOGGLE =====
 function toggleTheme() {
   const html = document.documentElement;
@@ -90,6 +99,13 @@ function addToCart(productId, productName, productPrice, productImage) {
   }
   saveCart();
   showToast(`${productName} added to cart! 👜`);
+  // Snap Pixel: Add to Cart
+  snapTrack('ADD_CART', {
+    'price': Number(productPrice) || 0,
+    'currency': 'NGN',
+    'item_ids': [String(productId)],
+    'number_items': 1
+  });
 }
 
 function removeFromCart(productId) { cart = cart.filter(item => item.id !== productId); saveCart(); renderCartItems(); }
@@ -280,6 +296,15 @@ function payWithPaystack() {
   let discount = 0;
   if (appliedPromo && appliedPromo.type === 'percent') discount = Math.round(subtotal * (appliedPromo.discount / 100));
   const total = (subtotal + deliveryFee - discount) * 100;
+  // Snap Pixel: Start Checkout
+  const snapItemIds = cart.map(i => String(i.id));
+  const snapItemCount = cart.reduce((sum, i) => sum + i.qty, 0);
+  snapTrack('START_CHECKOUT', {
+    'price': total / 100,
+    'currency': 'NGN',
+    'item_ids': snapItemIds,
+    'number_items': snapItemCount
+  });
   const handler = PaystackPop.setup({
     key: 'pk_live_871cdf2e58f5d467a3abc5d579e801e9783a52ee',
     email: email,
@@ -302,6 +327,14 @@ function payWithPaystack() {
       ]
     },
     callback: function(response) {
+      // Snap Pixel: Purchase
+      snapTrack('PURCHASE', {
+        'price': total / 100,
+        'currency': 'NGN',
+        'transaction_id': response.reference,
+        'item_ids': snapItemIds,
+        'number_items': snapItemCount
+      });
       if (appliedPromo?.code === 'DEARESTSISI' || appliedPromo?.code === 'WEHIT1K') incrementPromoUse(appliedPromo.code);
       cart = [];
       saveCart();
