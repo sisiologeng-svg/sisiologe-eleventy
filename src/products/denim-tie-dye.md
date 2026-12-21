@@ -6,7 +6,7 @@ category: bags
 image: /images/products/img_7278.jpeg
 image2: /images/products/img_7282.jpeg
 image3: /images/products/img_7286.jpeg
-image4: /images/products/img_7283.jpeg
+image4: /images/products/denim-tie-dye-4.jpeg
 description: >-
   Preloved | Size: Medium 
 

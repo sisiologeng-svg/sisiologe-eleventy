@@ -5,7 +5,7 @@ on_sale: false
 category: bags
 image: /images/products/img_7259.jpeg
 image2: /images/products/img_7258.jpeg
-image3: /images/products/img_7266.jpeg
+image3: /images/products/benetton-soleil-3.jpeg
 image4: /images/products/img_7264.jpeg
 description: >-
   Preloved | Brand: United Colors of Benetton | Size: Small

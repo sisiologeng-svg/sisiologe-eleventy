@@ -5,7 +5,7 @@ on_sale: false
 category: bags
 image: /images/products/img_5488.jpeg
 image2: /images/products/img_5489.jpeg
-image3: /images/products/img_5491.jpeg
+image3: /images/products/la-pargayo-noir-duffel-3.jpeg
 image4: /images/products/img_5492.jpeg
 description: >-
   restock not guaranteed
