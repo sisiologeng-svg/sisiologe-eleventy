@@ -16,7 +16,7 @@ description: >-
   Brown and beige plaid canvas satchel with dark brown leather trim and a gold shield-style clasp. Classic checkered pattern gives it a timeless, preppy feel. A versatile everyday bag that pairs with almost anything.
 
   Restock not guaranteed — once it's gone, it's gone.
-available: true
+available: false
 featured: false
 badge: sale
 ---
